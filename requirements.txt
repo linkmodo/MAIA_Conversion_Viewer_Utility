@@ -1,0 +1,11 @@
+# Minimal Required Dependencies for MAIA Converter GUI
+# Install with: pip install -r requirements_minimal.txt
+
+# Core dependencies
+pydicom>=2.4.0          # DICOM file reading
+pillow>=10.0.0          # Image processing (PIL)
+numpy>=1.24.0           # Array operations
+matplotlib>=3.7.0       # Plotting and visualization
+opencv-python>=4.8.0    # Image operations (cv2)
+
+# Note: tkinter is included with Python standard library (no pip install needed)
